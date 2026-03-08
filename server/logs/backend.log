@@ -1,0 +1,19 @@
+
+> meu-super-pro@2.0.0 server
+> node server/index.js
+
+✅ Configuração do PostgreSQL carregada
+
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║           🏪 MEU SUPER PRO - Servidor Iniciado               ║
+║                                                              ║
+╠══════════════════════════════════════════════════════════════╣
+║  📡 API: http://localhost:3001                             ║
+║  🗄️  PostgreSQL: ✅ Conectado                    ║
+║  🔐 WebAuthn: Ativo                                          ║
+║  💾 Backup Auto: ✅ OK              ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+    
+✅ Backup automático realizado: backup-auto-2026-03-06T08-14-37-336Z.json
